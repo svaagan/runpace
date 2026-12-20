@@ -1,9 +1,9 @@
 {
-  "oppdatert": "2026-12-17",
+  "oppdatert": "2026-12-18",
   "forsteDag": "2026-08-04",
   "usdNok": 10.5,
   "totalt": {
-    "nedlastinger": 1017,
+    "nedlastinger": 1018,
     "kjop": 13,
     "kr": 133.06,
     "perValuta": {
@@ -511,6 +511,14 @@
       "kr": 0
     },
     "2026-12-17": {
+      "nedlastinger": 1,
+      "pro": 0,
+      "supporter": 0,
+      "app": 0,
+      "annet": 0,
+      "kr": 0
+    },
+    "2026-12-18": {
       "nedlastinger": 1,
       "pro": 0,
       "supporter": 0,
